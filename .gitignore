@@ -1,0 +1,5 @@
+build/
+external/
+ofxTestLog.txt
+*.exp
+*.lib
